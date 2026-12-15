@@ -110,7 +110,7 @@ That happens to every number that is not prime. Whichever prime is hiding inside
 
 So this time it works in both directions. If the middle disappears, the number is prime. If it does not, the number is not prime. No exceptions.
 
-This is the idea of the proof, not every detail. The full proof is only a few lines long. It is Lemma 2.1 in ["PRIMES is in P"](https://www.cse.iitk.ac.in/users/manindra/algebra/primality_v6.pdf), the paper I am working towards.
+This is the idea of the proof, not every detail. The full proof is only a few lines long. You can read it in ["PRIMES is in P"](https://www.cse.iitk.ac.in/users/manindra/algebra/primality_v6.pdf), the paper I am working towards, as Lemma 2.1. The paper was not the first to use this fact, but it explains it neatly.
 
 ## 561, finally
 
