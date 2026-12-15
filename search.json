@@ -4,7 +4,7 @@
     "href": "results/aks-primality/index.html",
     "title": "PRIMES is in P: the AKS primality test",
     "section": "",
-    "text": "NoteComing soon\n\n\n\nI am still working through this one. Below is the result itself and what the write-up will cover."
+    "text": "NoteWork in progress\n\n\n\nI am still working through this one, and adding to this page as I go."
   },
   {
     "objectID": "results/aks-primality/index.html#the-statement",
@@ -14,11 +14,18 @@
     "text": "The statement\nWhether a whole number is prime can be decided by a deterministic algorithm whose running time is polynomial in the number of digits.\nIt all grows out of one identity. For integers n \\ge 2 and a with \\gcd(a, n) = 1,\n\nn \\text{ is prime} \\iff (X + a)^n \\equiv X^n + a \\pmod{n}."
   },
   {
-    "objectID": "results/aks-primality/index.html#what-this-page-will-cover",
-    "href": "results/aks-primality/index.html#what-this-page-will-cover",
+    "objectID": "results/aks-primality/index.html#warm-up-fermats-little-theorem",
+    "href": "results/aks-primality/index.html#warm-up-fermats-little-theorem",
     "title": "PRIMES is in P: the AKS primality test",
-    "section": "What this page will cover",
-    "text": "What this page will cover\n\nWarm-up: Fermat’s little theorem, the Carmichael numbers that fool it, and why the identity above is never fooled.\nThe algorithm: checking the identity modulo X^r - 1 as well, for a small r and each a up to \\lfloor \\sqrt{\\varphi(r)}\\, \\log_2 n \\rfloor.\nWhy it is correct: why a small enough r always exists, and how two groups built from “introspective” numbers force a contradiction if n is not a prime power.\nWorked examples: the test run on actual numbers.\nWhat came after: the running time, and later improvements."
+    "section": "Warm-up: Fermat’s little theorem",
+    "text": "Warm-up: Fermat’s little theorem\nPick any whole number and any prime. Multiply the number by itself until you have as many copies of it as the prime says. Divide the result by the prime, and the remainder is the same as if you had divided your original number by it.\nFor example, take the number 2 and the prime 5. Five 2s multiplied together make 32. Divide 32 by 5 and you get 6, with 2 left over. That is the 2 we started with.\nIn symbols: if p is prime, then for every integer a,\n\na^p \\equiv a \\pmod{p}.\n\nThis gives us a way to catch numbers that are not prime. If someone claims a number is prime, run this check on it. If the remainder comes out different, the claim is false, and we know that without finding a single factor. If it comes out the same, the number might be prime, but we cannot be sure."
+  },
+  {
+    "objectID": "results/aks-primality/index.html#still-to-come",
+    "href": "results/aks-primality/index.html#still-to-come",
+    "title": "PRIMES is in P: the AKS primality test",
+    "section": "Still to come",
+    "text": "Still to come\n\nRest of the warm-up: why Fermat’s little theorem is true, the Carmichael numbers that fool it, and why the identity above is never fooled.\nThe algorithm: checking the identity modulo X^r - 1 as well, for a small r and each a up to \\lfloor \\sqrt{\\varphi(r)}\\, \\log_2 n \\rfloor.\nWhy it is correct: why a small enough r always exists, and how two groups built from “introspective” numbers force a contradiction if n is not a prime power.\nWorked examples: the test run on actual numbers.\nWhat came after: the running time, and later improvements."
   },
   {
     "objectID": "results/aks-primality/index.html#source",
@@ -39,6 +46,6 @@
     "href": "index.html",
     "title": "Maths, Understood",
     "section": "",
-    "text": "Some results in mathematics are too beautiful to just take on trust. Here I pick one at a time, work through it until I actually understand why it is true, and write that understanding down for anyone else who enjoys this kind of thing.\n\n\n\n\n\n\n\n\n\nPRIMES is in P: the AKS primality test\n\n\n\nComing soon: a deterministic polynomial-time test for primality, built on one binomial identity.\n\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Some results in mathematics are too beautiful to just take on trust. Here I pick one at a time, work through it until I actually understand why it is true, and write that understanding down for anyone else who enjoys this kind of thing.\n\n\n\n\n\n\n\n\n\nPRIMES is in P: the AKS primality test\n\n\n\nIn progress: a deterministic polynomial-time test for primality, built on one binomial identity.\n\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\nNo matching items"
   }
 ]
