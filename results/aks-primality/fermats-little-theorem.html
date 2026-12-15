@@ -368,6 +368,7 @@ window.Quarto = {
    
   <ul>
   <li><a href="#a-shortcut" id="toc-a-shortcut" class="nav-link active" data-scroll-target="#a-shortcut">A shortcut</a></li>
+  <li><a href="#a-ridiculously-limited-shortcut" id="toc-a-ridiculously-limited-shortcut" class="nav-link" data-scroll-target="#a-ridiculously-limited-shortcut">A ridiculously limited shortcut</a></li>
   </ul>
 </nav>
     </div>
@@ -441,7 +442,6 @@ window.Quarto = {
 <p>Now a monster. Write down 100 ninety-seven times, and multiply them all together. The result has 195 digits. What is the remainder when it is divided by 97?</p>
 <p>97 is prime, and there are ninety-seven 100s. So I only need to divide 100 by 97. The remainder is <strong>3</strong>.</p>
 <p>A 195-digit number, and we did it in our heads.</p>
-<p>One warning: the shortcut needs the number of copies to be the same as the prime we are dividing by. With five 9s instead of seven, dividing by 7 leaves 4, not 2.</p>
 <p>Mathematicians have a short way of writing all this. Seven 9s multiplied together is written <span class="math inline">9^7</span>, and “the remainder when divided by 7” is written “mod 7”. So what we just found is</p>
 <p><span class="math display">
 9^7 \bmod 7 = 9 \bmod 7 = 2.
@@ -450,6 +450,16 @@ window.Quarto = {
 <blockquote class="blockquote">
 <p>“Nine to the power seven, mod seven, equals nine mod seven, which equals two.”</p>
 </blockquote>
+</section>
+<section id="a-ridiculously-limited-shortcut" class="level2">
+<h2 class="anchored" data-anchor-id="a-ridiculously-limited-shortcut">A ridiculously limited shortcut</h2>
+<p>The shortcut is nice, but its power is ridiculously limited. The number of times I multiply and the number I divide by have to be the same.</p>
+<p>Seven 9s, divided by 7? Easy, the answer is 2.</p>
+<p>Five 9s, divided by 7? The shortcut says nothing. The answer is 4, and I had to work it out the long way.</p>
+<p>Eight 9s, divided by 7? Nothing again.</p>
+<p>And even when the two numbers are the same, that number has to be prime.</p>
+<p>How often will someone ask me a question that fits all of that? Almost never. As a way to find remainders, this is close to useless.</p>
+<p>But look at that last condition again. The trick cares about whether a number is prime. So what if I stop using it to find remainders, and use it to find primes?</p>
 
 
 </section>
