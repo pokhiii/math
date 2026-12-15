@@ -72,5 +72,15 @@
     "crumbs": [
       "1. Fermat's little theorem"
     ]
+  },
+  {
+    "objectID": "results/aks-primality/fermats-little-theorem.html#turning-the-trick-around",
+    "href": "results/aks-primality/fermats-little-theorem.html#turning-the-trick-around",
+    "title": "Chapter 1: Fermat’s little theorem",
+    "section": "Turning the trick around",
+    "text": "Turning the trick around\nGive me a number p, and I will try to tell you whether it is prime.\n\nI choose a whole number x.\nI compute x^p, divide it by p, and note the remainder r_1.\nI divide plain x by p, and note the remainder r_2.\nIf r_1 and r_2 are the same, can I say that p is prime?\n\nLet’s try it.\nIs 7 prime? I choose 2.\n\n2^7 = 128, and 128 divided by 7 leaves 2.\n2 divided by 7 leaves 2.\n\nThe same. And yes, 7 is prime.\nIs 5 prime? I choose 3.\n\n3^5 = 243, and 243 divided by 5 leaves 3.\n3 divided by 5 leaves 3.\n\nThe same. And yes, 5 is prime.\nIs 6 prime? I choose 3.\n\n3^6 = 729, and 729 divided by 6 leaves 3.\n3 divided by 6 leaves 3.\n\nThe same. But 6 is 2 × 3. It is not prime!\nSo the answer is no. Matching remainders do not prove that p is prime.",
+    "crumbs": [
+      "1. Fermat's little theorem"
+    ]
   }
 ]

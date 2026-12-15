@@ -370,6 +370,7 @@ window.Quarto = {
   <li><a href="#the-trick-in-one-statement" id="toc-the-trick-in-one-statement" class="nav-link active" data-scroll-target="#the-trick-in-one-statement">The trick in one statement</a></li>
   <li><a href="#a-shortcut" id="toc-a-shortcut" class="nav-link" data-scroll-target="#a-shortcut">A shortcut</a></li>
   <li><a href="#a-ridiculously-limited-shortcut" id="toc-a-ridiculously-limited-shortcut" class="nav-link" data-scroll-target="#a-ridiculously-limited-shortcut">A ridiculously limited shortcut</a></li>
+  <li><a href="#turning-the-trick-around" id="toc-turning-the-trick-around" class="nav-link" data-scroll-target="#turning-the-trick-around">Turning the trick around</a></li>
   </ul>
 </nav>
     </div>
@@ -477,6 +478,36 @@ window.Quarto = {
 <p>And even when the two numbers are the same, that number has to be prime.</p>
 <p>How often will someone ask me a question that fits all of that? Almost never. As a way to find remainders, this is close to useless.</p>
 <p>But look at that last condition again. The trick cares about whether a number is prime. So what if I stop using it to find remainders, and use it to find primes?</p>
+</section>
+<section id="turning-the-trick-around" class="level2">
+<h2 class="anchored" data-anchor-id="turning-the-trick-around">Turning the trick around</h2>
+<p>Give me a number <span class="math inline">p</span>, and I will try to tell you whether it is prime.</p>
+<ol type="1">
+<li>I choose a whole number <span class="math inline">x</span>.</li>
+<li>I compute <span class="math inline">x^p</span>, divide it by <span class="math inline">p</span>, and note the remainder <span class="math inline">r_1</span>.</li>
+<li>I divide plain <span class="math inline">x</span> by <span class="math inline">p</span>, and note the remainder <span class="math inline">r_2</span>.</li>
+<li>If <span class="math inline">r_1</span> and <span class="math inline">r_2</span> are the same, can I say that <span class="math inline">p</span> is prime?</li>
+</ol>
+<p>Let’s try it.</p>
+<p><strong>Is 7 prime?</strong> I choose 2.</p>
+<ul>
+<li><span class="math inline">2^7 = 128</span>, and 128 divided by 7 leaves <strong>2</strong>.</li>
+<li>2 divided by 7 leaves <strong>2</strong>.</li>
+</ul>
+<p>The same. And yes, 7 is prime.</p>
+<p><strong>Is 5 prime?</strong> I choose 3.</p>
+<ul>
+<li><span class="math inline">3^5 = 243</span>, and 243 divided by 5 leaves <strong>3</strong>.</li>
+<li>3 divided by 5 leaves <strong>3</strong>.</li>
+</ul>
+<p>The same. And yes, 5 is prime.</p>
+<p><strong>Is 6 prime?</strong> I choose 3.</p>
+<ul>
+<li><span class="math inline">3^6 = 729</span>, and 729 divided by 6 leaves <strong>3</strong>.</li>
+<li>3 divided by 6 leaves <strong>3</strong>.</li>
+</ul>
+<p>The same. But 6 is 2 × 3. It is not prime!</p>
+<p>So the answer is no. Matching remainders do not prove that <span class="math inline">p</span> is prime.</p>
 
 
 </section>
