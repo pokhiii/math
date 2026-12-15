@@ -136,4 +136,6 @@ So using Fermat's little theorem in reverse has two problems:
 
 The first problem I can fix by trying another $x$. The second I cannot.
 
-How do you catch a number like 561?
+Numbers like 561 are called **Carmichael numbers**, after Robert Carmichael, an American mathematician who wrote about them in 1910. After 561 come 1105 and 1729, and there are infinitely many of them.
+
+How do you catch a Carmichael number?
