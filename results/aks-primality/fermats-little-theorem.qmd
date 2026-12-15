@@ -129,4 +129,11 @@ So one $x$ is not enough. But what if I try lots of them? Surely a number that i
 
 It can. The smallest one that does is 561. It is 3 × 11 × 17, so it is not prime. But whichever whole number you choose, the remainders match. Every time.
 
-How do you catch a number like that?
+So using Fermat's little theorem in reverse has two problems:
+
+1. Some numbers that are not prime look prime for the $x$ I happened to choose. Like 6, when I chose 3.
+2. Some numbers that are not prime look prime for every $x$ I could ever choose. Like 561.
+
+The first problem I can fix by trying another $x$. The second I cannot.
+
+How do you catch a number like 561?
