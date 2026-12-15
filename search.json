@@ -64,16 +64,6 @@
     ]
   },
   {
-    "objectID": "results/aks-primality/fermats-little-theorem.html#a-ridiculously-limited-shortcut",
-    "href": "results/aks-primality/fermats-little-theorem.html#a-ridiculously-limited-shortcut",
-    "title": "Chapter 1: Fermat’s little theorem",
-    "section": "A ridiculously limited shortcut",
-    "text": "A ridiculously limited shortcut\nThe shortcut is nice, but its power is ridiculously limited. The number of times I multiply and the number I divide by have to be the same.\nSeven 9s, divided by 7? Easy, the answer is 2.\nFive 9s, divided by 7? The shortcut says nothing. The answer is 4, and I had to work it out the long way.\nEight 9s, divided by 7? Nothing again.\nAnd even when the two numbers are the same, that number has to be prime.\nHow often will someone ask me a question that fits all of that? Almost never. As a way to find remainders, this is close to useless.\nBut look at that last condition again. The trick cares about whether a number is prime. So what if I stop using it to find remainders, and use it to find primes?",
-    "crumbs": [
-      "1. Fermat's little theorem"
-    ]
-  },
-  {
     "objectID": "results/aks-primality/fermats-little-theorem.html#turning-the-trick-around",
     "href": "results/aks-primality/fermats-little-theorem.html#turning-the-trick-around",
     "title": "Chapter 1: Fermat’s little theorem",
