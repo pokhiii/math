@@ -98,25 +98,52 @@ The number on the left is the power. A blue circle means the number can be divid
 
 In the rows for 2, 3, 5 and 7, the whole middle is blue. In the rows for 4 and 6, something always sticks out.
 
-Why? The secret is in where these numbers come from. The binomial theorem gives a recipe for them. For 6, the number in front of $X^2$ is
+Why? Let me count.
+
+Start small, with three brackets: $(X + 1)(X + 1)(X + 1)$. To multiply them out, take one thing from each bracket, either the $X$ or the 1, in every possible way. How many ways give me $X^2$? I need $X$ from two brackets and 1 from the other:
+
+- $X \cdot X \cdot 1$
+- $X \cdot 1 \cdot X$
+- $1 \cdot X \cdot X$
+
+Three ways. That is why there is a 3 in front of $X^2$. The number in front is just a count.
+
+Now six brackets. How many ways give me $X^2$? I need to pick two brackets out of six to take an $X$ from.
+
+- For the first pick, I have 6 brackets to choose from.
+- For the second pick, 5 are left.
+
+That makes 6 × 5 = 30. But I have counted every pair twice: picking bracket 1 and then bracket 4 is the same as picking 4 and then 1. So I divide by 2.
 
 $$
-\frac{6 \times 5}{2 \times 1} = 15
+\frac{6 \times 5}{2} = 15
 $$
 
-and the number in front of $X^3$ is
+There is the 15 from the triangle. For $X^3$ I pick three brackets: 6 × 5 × 4 = 120. The same three can be picked in 3 × 2 × 1 = 6 different orders, so I divide by 6.
 
 $$
-\frac{6 \times 5 \times 4}{3 \times 2 \times 1} = 20.
+\frac{6 \times 5 \times 4}{3 \times 2 \times 1} = 20
 $$
 
-Start at 6 and count down on the top. Count down to 1 on the bottom. Use as many numbers as the power of $X$.
+There is the 20. The top counts the picks. The bottom removes the repeats.
 
-**If the number is prime,** say 7, the top always starts with 7. The bottom only has numbers smaller than 7, and nothing smaller than a prime can cancel it. The 7 survives, so the result can always be divided by 7.
+**Now take a prime, like 7.** Here is the number in front of $X^3$:
 
-**If the number is not prime,** it has a smaller prime inside it. 6 has a 2 inside it. So look at the number in front of $X^2$. The 2 on the bottom cancels the 2 inside the 6. The result, 15, has lost its 2, so it can no longer be divided by 6.
+$$
+\frac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35
+$$
 
-That happens to every number that is not prime. Whichever prime is hiding inside it, look at that power of $X$, and the division fails.
+The top starts with 7. To get rid of that 7, something on the bottom would have to cancel it. But 7 is prime, and everything on the bottom is smaller than 7. Nothing can touch it. So the 7 survives, and 35 can be divided by 7. The same goes for every number in the middle.
+
+**Now take 6, which is not prime.** It is 2 × 3, so there is a 2 hiding inside it. Look at the number in front of $X^2$:
+
+$$
+\frac{6 \times 5}{2} = \frac{\cancel{2} \times 3 \times 5}{\cancel{2}} = 3 \times 5 = 15
+$$
+
+The 2 on the bottom cancels the 2 inside the 6. What is left has no 2 in it, so it cannot be divided by 6.
+
+Every number that is not prime has a smaller prime hiding inside it. If it is a 2, look at $X^2$. If it is a 3, look at $X^3$. The bottom always cancels one of them, and the division fails.
 
 So this time it works in both directions. If the middle disappears, the number is prime. If it does not, the number is not prime. No exceptions.
 
