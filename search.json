@@ -4,7 +4,57 @@
     "href": "results/aks-primality/the-test-nothing-can-fool.html",
     "title": "Chapter 2: The test nothing can fool",
     "section": "",
-    "text": "The last chapter left us looking for a better test: one where a match always means prime, and that not even a Carmichael number can fool. Keep that in mind. First, let me show you another trick.\n\nPick a prime number: 2, 3, 5, 7, 11, …\nWrite down (X + 1) as many times as your prime number says, and multiply them all together. Leave X as a letter. Do not put a number in its place.\nLook at the numbers in front of the Xs. Ignore the very first and the very last term.\nDivide each of those numbers by your prime number and note the remainders.\nAre the remainders all 0?\n\nHere is mine.\n\nI pick 3.\nThree of them multiplied together: (X + 1)(X + 1)(X + 1) = X^3 + 3X^2 + 3X + 1.\nIgnoring the first and last terms, I have 3 and 3.\nDivided by 3, they leave 0 and 0.\nYes, all 0!\n\nLucky again? Let me try two more.\nThis time, 5.\n\nI pick 5.\nFive of them multiplied together: X^5 + 5X^4 + 10X^3 + 10X^2 + 5X + 1.\nI have 5, 10, 10 and 5.\nDivided by 5, they leave 0, 0, 0 and 0.\nAll 0 again!\n\nAnd now, 7.\n\nI pick 7.\nSeven of them multiplied together: X^7 + 7X^6 + 21X^5 + 35X^4 + 35X^3 + 21X^2 + 7X + 1.\nI have 7, 21, 35, 35, 21 and 7.\nDivided by 7, every one of them leaves 0.\nAnd again!\n\nThree out of three. By now you know this is not a coincidence.",
+    "text": "The last chapter left us looking for a better test: one where a match always means prime, and that not even a Carmichael number can fool. Keep that in mind. First, let me show you another trick.\nHere is mine.\nLucky again? Let me try two more.\nThis time, 5.\nAnd now, 7.\nThree out of three. By now you know this is not a coincidence.",
+    "crumbs": [
+      "2. The test nothing can fool"
+    ]
+  },
+  {
+    "objectID": "results/aks-primality/the-test-nothing-can-fool.html#the-middle-disappears",
+    "href": "results/aks-primality/the-test-nothing-can-fool.html#the-middle-disappears",
+    "title": "Chapter 2: The test nothing can fool",
+    "section": "The middle disappears",
+    "text": "The middle disappears\nLook at what survives. For a prime, every number in the middle leaves 0. Only the first and the last term are left. So if I only care about remainders, seven (X + 1)s multiplied together might as well be X^7 + 1.\nIn general: take a prime number p and multiply p copies of (X + 1) together. Replace every number in front of an X with its remainder when divided by p. What you are left with is X^p + 1.\nMathematicians write it like this:\n\n(X + 1)^p \\equiv X^p + 1 \\pmod{p}\n\nRead it aloud like this:\n\n“X plus one, to the power p, is congruent to X to the power p, plus one, mod p.”\n\n“Congruent” just means that the two sides leave the same remainders.",
+    "crumbs": [
+      "2. The test nothing can fool"
+    ]
+  },
+  {
+    "objectID": "results/aks-primality/the-test-nothing-can-fool.html#can-6-fool-this-one",
+    "href": "results/aks-primality/the-test-nothing-can-fool.html#can-6-fool-this-one",
+    "title": "Chapter 2: The test nothing can fool",
+    "section": "Can 6 fool this one?",
+    "text": "Can 6 fool this one?\nIn the last chapter I turned the trick around, and it fell apart. 6 is not prime, but it passed. So let me do the same here, and be suspicious.\nI start with 4, which is not prime.\n\n(X + 1)^4 = X^4 + 4X^3 + 6X^2 + 4X + 1\n\nThe 4s are fine, but 6 divided by 4 leaves 2. The middle did not disappear. 4 is caught.\nNow 6, the one that fooled me.\n\n(X + 1)^6 = X^6 + 6X^5 + 15X^4 + 20X^3 + 15X^2 + 6X + 1\n\n15 divided by 6 leaves 3. 20 divided by 6 leaves 2. 6 is caught too.\nAnd notice what I did not do. I did not choose an x. Last time, 6 got away because I happened to choose 3. Here X stays a letter, so there is no lucky choice to hide behind.",
+    "crumbs": [
+      "2. The test nothing can fool"
+    ]
+  },
+  {
+    "objectID": "results/aks-primality/the-test-nothing-can-fool.html#why-nothing-gets-away",
+    "href": "results/aks-primality/the-test-nothing-can-fool.html#why-nothing-gets-away",
+    "title": "Chapter 2: The test nothing can fool",
+    "section": "Why nothing gets away",
+    "text": "Why nothing gets away\nTwo numbers caught is nice. But 561 taught me not to trust a few examples. Why should this work for every number that is not prime?\nThe secret is in where the middle numbers come from. There is a recipe for them. For 6, the number in front of X^2 is\n\n\\frac{6 \\times 5}{2 \\times 1} = 15\n\nand the number in front of X^3 is\n\n\\frac{6 \\times 5 \\times 4}{3 \\times 2 \\times 1} = 20.\n\nStart at 6 and count down on the top. Count down to 1 on the bottom. Use as many numbers as the power of X.\nIf the number is prime, say 7, the top always starts with 7. The bottom only has numbers smaller than 7, and nothing smaller than a prime can cancel it. The 7 survives, so the result can always be divided by 7.\nIf the number is not prime, it has a smaller prime inside it. 6 has a 2 inside it. So look at the number in front of X^2. The 2 on the bottom cancels the 2 inside the 6. The result, 15, has lost its 2, so it can no longer be divided by 6.\nThat happens to every number that is not prime. Whichever prime is hiding inside it, look at that power of X, and the division fails.\nSo this time it works in both directions. If the middle disappears, the number is prime. If it does not, the number is not prime. No exceptions.",
+    "crumbs": [
+      "2. The test nothing can fool"
+    ]
+  },
+  {
+    "objectID": "results/aks-primality/the-test-nothing-can-fool.html#finally",
+    "href": "results/aks-primality/the-test-nothing-can-fool.html#finally",
+    "title": "Chapter 2: The test nothing can fool",
+    "section": "561, finally",
+    "text": "561, finally\n561 is 3 × 11 × 17. There is a 3 hiding inside it, so I look at the number in front of X^3:\n\n\\frac{561 \\times 560 \\times 559}{3 \\times 2 \\times 1} = 29{,}269{,}240\n\nDivide that by 561, and it leaves 187. Not 0.\nThe number that fooled every x is caught.",
+    "crumbs": [
+      "2. The test nothing can fool"
+    ]
+  },
+  {
+    "objectID": "results/aks-primality/the-test-nothing-can-fool.html#so-are-we-done",
+    "href": "results/aks-primality/the-test-nothing-can-fool.html#so-are-we-done",
+    "title": "Chapter 2: The test nothing can fool",
+    "section": "So are we done?",
+    "text": "So are we done?\nWe have a test that is never wrong. Why is this not the end of the story?\nBecause I cheated. I knew to look at X^3 only because I already knew that 3 divides 561. If you hand me a number and I know nothing about it, I have to check the whole middle. For 561, that is 560 numbers. For a number with 100 digits, there are more of them than there are atoms in the universe.\nA perfect test that never finishes is not much use.\nIn 2002, Manindra Agrawal, Neeraj Kayal and Nitin Saxena, three computer scientists at IIT Kanpur in India, found a way to keep the test perfect and make it fast.",
     "crumbs": [
       "2. The test nothing can fool"
     ]

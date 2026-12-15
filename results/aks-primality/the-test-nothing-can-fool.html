@@ -368,8 +368,18 @@ window.Quarto = {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#the-middle-disappears" id="toc-the-middle-disappears" class="nav-link active" data-scroll-target="#the-middle-disappears">The middle disappears</a></li>
+  <li><a href="#can-6-fool-this-one" id="toc-can-6-fool-this-one" class="nav-link" data-scroll-target="#can-6-fool-this-one">Can 6 fool this one?</a></li>
+  <li><a href="#why-nothing-gets-away" id="toc-why-nothing-gets-away" class="nav-link" data-scroll-target="#why-nothing-gets-away">Why nothing gets away</a></li>
+  <li><a href="#finally" id="toc-finally" class="nav-link" data-scroll-target="#finally">561, finally</a></li>
+  <li><a href="#so-are-we-done" id="toc-so-are-we-done" class="nav-link" data-scroll-target="#so-are-we-done">So are we done?</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -428,8 +438,70 @@ window.Quarto = {
 <li>And again!</li>
 </ol>
 <p>Three out of three. By now you know this is not a coincidence.</p>
+<section id="the-middle-disappears" class="level2">
+<h2 class="anchored" data-anchor-id="the-middle-disappears">The middle disappears</h2>
+<p>Look at what survives. For a prime, every number in the middle leaves 0. Only the first and the last term are left. So if I only care about remainders, seven <span class="math inline">(X + 1)</span>s multiplied together might as well be <span class="math inline">X^7 + 1</span>.</p>
+<p>In general: take a prime number <span class="math inline">p</span> and multiply <span class="math inline">p</span> copies of <span class="math inline">(X + 1)</span> together. Replace every number in front of an <span class="math inline">X</span> with its remainder when divided by <span class="math inline">p</span>. What you are left with is <span class="math inline">X^p + 1</span>.</p>
+<p>Mathematicians write it like this:</p>
+<p><span class="math display">
+(X + 1)^p \equiv X^p + 1 \pmod{p}
+</span></p>
+<p>Read it aloud like this:</p>
+<blockquote class="blockquote">
+<p>“X plus one, to the power p, is congruent to X to the power p, plus one, mod p.”</p>
+</blockquote>
+<p>“Congruent” just means that the two sides leave the same remainders.</p>
+</section>
+<section id="can-6-fool-this-one" class="level2">
+<h2 class="anchored" data-anchor-id="can-6-fool-this-one">Can 6 fool this one?</h2>
+<p>In the last chapter I turned the trick around, and it fell apart. 6 is not prime, but it passed. So let me do the same here, and be suspicious.</p>
+<p>I start with 4, which is not prime.</p>
+<p><span class="math display">
+(X + 1)^4 = X^4 + 4X^3 + 6X^2 + 4X + 1
+</span></p>
+<p>The 4s are fine, but 6 divided by 4 leaves <strong>2</strong>. The middle did not disappear. 4 is caught.</p>
+<p>Now 6, the one that fooled me.</p>
+<p><span class="math display">
+(X + 1)^6 = X^6 + 6X^5 + 15X^4 + 20X^3 + 15X^2 + 6X + 1
+</span></p>
+<p>15 divided by 6 leaves <strong>3</strong>. 20 divided by 6 leaves <strong>2</strong>. 6 is caught too.</p>
+<p>And notice what I did not do. I did not choose an <span class="math inline">x</span>. Last time, 6 got away because I happened to choose 3. Here <span class="math inline">X</span> stays a letter, so there is no lucky choice to hide behind.</p>
+</section>
+<section id="why-nothing-gets-away" class="level2">
+<h2 class="anchored" data-anchor-id="why-nothing-gets-away">Why nothing gets away</h2>
+<p>Two numbers caught is nice. But 561 taught me not to trust a few examples. Why should this work for <em>every</em> number that is not prime?</p>
+<p>The secret is in where the middle numbers come from. There is a recipe for them. For 6, the number in front of <span class="math inline">X^2</span> is</p>
+<p><span class="math display">
+\frac{6 \times 5}{2 \times 1} = 15
+</span></p>
+<p>and the number in front of <span class="math inline">X^3</span> is</p>
+<p><span class="math display">
+\frac{6 \times 5 \times 4}{3 \times 2 \times 1} = 20.
+</span></p>
+<p>Start at 6 and count down on the top. Count down to 1 on the bottom. Use as many numbers as the power of <span class="math inline">X</span>.</p>
+<p><strong>If the number is prime,</strong> say 7, the top always starts with 7. The bottom only has numbers smaller than 7, and nothing smaller than a prime can cancel it. The 7 survives, so the result can always be divided by 7.</p>
+<p><strong>If the number is not prime,</strong> it has a smaller prime inside it. 6 has a 2 inside it. So look at the number in front of <span class="math inline">X^2</span>. The 2 on the bottom cancels the 2 inside the 6. The result, 15, has lost its 2, so it can no longer be divided by 6.</p>
+<p>That happens to every number that is not prime. Whichever prime is hiding inside it, look at that power of <span class="math inline">X</span>, and the division fails.</p>
+<p>So this time it works in both directions. If the middle disappears, the number is prime. If it does not, the number is not prime. No exceptions.</p>
+</section>
+<section id="finally" class="level2">
+<h2 class="anchored" data-anchor-id="finally">561, finally</h2>
+<p>561 is 3 × 11 × 17. There is a 3 hiding inside it, so I look at the number in front of <span class="math inline">X^3</span>:</p>
+<p><span class="math display">
+\frac{561 \times 560 \times 559}{3 \times 2 \times 1} = 29{,}269{,}240
+</span></p>
+<p>Divide that by 561, and it leaves <strong>187</strong>. Not 0.</p>
+<p>The number that fooled every <span class="math inline">x</span> is caught.</p>
+</section>
+<section id="so-are-we-done" class="level2">
+<h2 class="anchored" data-anchor-id="so-are-we-done">So are we done?</h2>
+<p>We have a test that is never wrong. Why is this not the end of the story?</p>
+<p>Because I cheated. I knew to look at <span class="math inline">X^3</span> only because I already knew that 3 divides 561. If you hand me a number and I know nothing about it, I have to check the whole middle. For 561, that is 560 numbers. For a number with 100 digits, there are more of them than there are atoms in the universe.</p>
+<p>A perfect test that never finishes is not much use.</p>
+<p>In 2002, <a href="https://en.wikipedia.org/wiki/Manindra_Agrawal">Manindra Agrawal</a>, <a href="https://en.wikipedia.org/wiki/Neeraj_Kayal">Neeraj Kayal</a> and <a href="https://en.wikipedia.org/wiki/Nitin_Saxena">Nitin Saxena</a>, three computer scientists at IIT Kanpur in India, found a way to keep the test perfect and make it fast.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
