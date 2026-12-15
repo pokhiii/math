@@ -95,3 +95,37 @@ And even when the two numbers are the same, that number has to be prime.
 How often will someone ask me a question that fits all of that? Almost never. As a way to find remainders, this is close to useless.
 
 But look at that last condition again. The trick cares about whether a number is prime. So what if I stop using it to find remainders, and use it to find primes?
+
+## Turning the trick around
+
+Give me a number $p$, and I will try to tell you whether it is prime.
+
+1. I choose a whole number $x$.
+2. I compute $x^p$, divide it by $p$, and note the remainder $r_1$.
+3. I divide plain $x$ by $p$, and note the remainder $r_2$.
+4. If $r_1$ and $r_2$ are the same, can I say that $p$ is prime?
+
+Let's try it.
+
+**Is 7 prime?** I choose 2.
+
+- $2^7 = 128$, and 128 divided by 7 leaves **2**.
+- 2 divided by 7 leaves **2**.
+
+The same. And yes, 7 is prime.
+
+**Is 5 prime?** I choose 3.
+
+- $3^5 = 243$, and 243 divided by 5 leaves **3**.
+- 3 divided by 5 leaves **3**.
+
+The same. And yes, 5 is prime.
+
+**Is 6 prime?** I choose 3.
+
+- $3^6 = 729$, and 729 divided by 6 leaves **3**.
+- 3 divided by 6 leaves **3**.
+
+The same. But 6 is 2 × 3. It is not prime!
+
+So the answer is no. Matching remainders do not prove that $p$ is prime.
