@@ -56,6 +56,10 @@ Read it aloud like this:
 
 "Congruent" just means that the two sides leave the same remainders.
 
+::: {.callout-note appearance="simple" icon=false}
+**Side note.** Who found this? I could not find a single name to credit. But it does have a nickname: the [freshman's dream](https://en.wikipedia.org/wiki/Freshman%27s_dream). Students new to algebra love to write $(X + 1)^2 = X^2 + 1$, forgetting the $2X$ in the middle. It is a classic mistake. But if you only care about remainders, and the power is the same prime you are dividing by, the mistake comes true.
+:::
+
 ## Can 6 fool this one?
 
 In the last chapter I turned the trick around, and it fell apart. 6 is not prime, but it passed. So let me do the same here, and be suspicious.
