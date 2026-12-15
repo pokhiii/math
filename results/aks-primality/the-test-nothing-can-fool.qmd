@@ -2,7 +2,7 @@
 title: "Chapter 2: The test nothing can fool"
 ---
 
-The last chapter ended with a question: how do you catch a Carmichael number? Keep it in mind. First, let me show you another trick.
+The last chapter left us looking for a better test: one where a match always means prime, and that not even a Carmichael number can fool. Keep that in mind. First, let me show you another trick.
 
 1. Pick a prime number: 2, 3, 5, 7, 11, ...
 2. Write down $(X + 1)$ as many times as your prime number says, and multiply them all together. Leave $X$ as a letter. Do not put a number in its place.

@@ -134,7 +134,13 @@ So using Fermat's little theorem in reverse has two problems:
 1. Some numbers that are not prime look prime for the $x$ I happened to choose. Like 6, when I chose 3.
 2. Some numbers that are not prime look prime for every $x$ I could ever choose. Like 561.
 
-The first problem I can fix by trying another $x$. The second I cannot.
+They look like two problems, but they are really one. Say I try ten different $x$s, and the remainders match every time. What do I have?
+
+- A prime?
+- A number like 6, where I have not hit the right $x$ yet?
+- A number like 561, where there is no right $x$ to hit?
+
+I cannot tell. However many I try, matching remainders never prove that $p$ is prime.
 
 Numbers like 561 are called **Carmichael numbers**. After 561 come 1105 and 1729, and there are infinitely many of them.
 
@@ -142,4 +148,4 @@ Numbers like 561 are called **Carmichael numbers**. After 561 come 1105 and 1729
 **Side note.** They are named after [Robert Carmichael](https://en.wikipedia.org/wiki/Robert_Daniel_Carmichael), an American mathematician. In 1910 he showed that numbers which fool every $x$ really do exist, with 561 as his example. And unlike Fermat, he did not leave the proof to others. He was not the first to spot them, though. [Václav Šimerka](https://en.wikipedia.org/wiki/V%C3%A1clav_%C5%A0imerka), a Czech mathematician, had listed the first seven in 1885, but hardly anyone noticed.
 :::
 
-How do you catch a Carmichael number?
+So I need a better test: one where a match always means prime, and that not even a Carmichael number can fool.
