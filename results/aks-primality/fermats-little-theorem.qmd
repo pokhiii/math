@@ -136,6 +136,10 @@ So using Fermat's little theorem in reverse has two problems:
 
 The first problem I can fix by trying another $x$. The second I cannot.
 
-Numbers like 561 are called **Carmichael numbers**, after Robert Carmichael, an American mathematician who wrote about them in 1910. After 561 come 1105 and 1729, and there are infinitely many of them.
+Numbers like 561 are called **Carmichael numbers**. After 561 come 1105 and 1729, and there are infinitely many of them.
+
+::: {.callout-note appearance="simple" icon=false}
+**Side note.** They are named after Robert Carmichael, an American mathematician. In 1910 he showed that numbers which fool every $x$ really do exist, with 561 as his example. And unlike Fermat, he did not leave the proof to others. He was not the first to spot them, though. Václav Šimerka, a Czech mathematician, had listed the first seven in 1885, but hardly anyone noticed.
+:::
 
 How do you catch a Carmichael number?
