@@ -50,6 +50,10 @@ This is called **Fermat's little theorem**. It works for every whole number and 
 
 I am not going to prove it here. Pierre de Fermat, a French lawyer who did mathematics on the side, stated it in a letter in 1640. He did not include a proof, saying he would have sent it if he did not fear it being too long. Leonhard Euler, a mathematician from Switzerland, gave the first published proof, in 1736.
 
+::: {.callout-note appearance="simple" icon=false}
+**Side note.** Fermat made a habit of this. Around 1637 he wrote in the margin of a book that he had a marvellous proof of another result, but the margin was too small to hold it. That one became known as Fermat's *last* theorem. Andrew Wiles finally proved it in 1994, more than 350 years later.
+:::
+
 ## A shortcut
 
 Since the trick always works, it is more than a trick. It is a shortcut.
