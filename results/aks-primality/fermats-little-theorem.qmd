@@ -48,10 +48,10 @@ Take a whole number $x$ and a prime number $p$. Divide $x$ by $p$ and note the r
 
 This is called **Fermat's little theorem**. It works for every whole number and every prime.
 
-I am not going to prove it here. Pierre de Fermat, a French lawyer who did mathematics on the side, stated it in a letter in 1640. He did not include a proof, saying he would have sent it if he did not fear it being too long. Leonhard Euler, a mathematician from Switzerland, gave the first published proof, in 1736.
+I am not going to prove it here. [Pierre de Fermat](https://en.wikipedia.org/wiki/Pierre_de_Fermat), a French lawyer who did mathematics on the side, stated it in a letter in 1640. He did not include a proof, saying he would have sent it if he did not fear it being too long. [Leonhard Euler](https://en.wikipedia.org/wiki/Leonhard_Euler), a mathematician from Switzerland, gave the first published proof, in 1736.
 
 ::: {.callout-note appearance="simple" icon=false}
-**Side note.** Fermat made a habit of this. Around 1637 he wrote in the margin of a book that he had a marvellous proof of another result, but the margin was too small to hold it. That one became known as Fermat's *last* theorem. Andrew Wiles finally proved it in 1994, more than 350 years later.
+**Side note.** Fermat made a habit of this. Around 1637 he wrote in the margin of a book that he had a marvellous proof of another result, but the margin was too small to hold it. That one became known as Fermat's *last* theorem. [Andrew Wiles](https://en.wikipedia.org/wiki/Andrew_Wiles) finally proved it in 1994, more than 350 years later.
 :::
 
 ## A shortcut
@@ -139,7 +139,7 @@ The first problem I can fix by trying another $x$. The second I cannot.
 Numbers like 561 are called **Carmichael numbers**. After 561 come 1105 and 1729, and there are infinitely many of them.
 
 ::: {.callout-note appearance="simple" icon=false}
-**Side note.** They are named after Robert Carmichael, an American mathematician. In 1910 he showed that numbers which fool every $x$ really do exist, with 561 as his example. And unlike Fermat, he did not leave the proof to others. He was not the first to spot them, though. Václav Šimerka, a Czech mathematician, had listed the first seven in 1885, but hardly anyone noticed.
+**Side note.** They are named after [Robert Carmichael](https://en.wikipedia.org/wiki/Robert_Daniel_Carmichael), an American mathematician. In 1910 he showed that numbers which fool every $x$ really do exist, with 561 as his example. And unlike Fermat, he did not leave the proof to others. He was not the first to spot them, though. [Václav Šimerka](https://en.wikipedia.org/wiki/V%C3%A1clav_%C5%A0imerka), a Czech mathematician, had listed the first seven in 1885, but hardly anyone noticed.
 :::
 
 How do you catch a Carmichael number?
