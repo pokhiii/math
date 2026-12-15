@@ -4,7 +4,27 @@
     "href": "results/aks-primality/index.html",
     "title": "PRIMES is in P: the AKS primality test",
     "section": "",
-    "text": "Let me show you a trick.\n\nPick a whole number: 0, 1, 2, 3, 4, 5, 6, …\nPick a prime number: 2, 3, 5, 7, 11, …\nDivide your whole number by your prime number and note the remainder. Remember this.\nNow write down your whole number as many times as your prime number says, and multiply them all together.\nDivide the result by your prime number and note the remainder.\nIs this the same remainder as in step 3?\n\nHere is mine.\n\nI pick 7.\nI pick 5.\n7 divided by 5 leaves a remainder of 2.\nFive 7s multiplied together: 7 × 7 × 7 × 7 × 7 = 16,807.\n16,807 divided by 5 leaves a remainder of 2.\nYes, the same!\n\nMaybe I just got lucky. Let me try two more.\nThis time, 8 and 3.\n\nI pick 8.\nI pick 3.\n8 divided by 3 leaves a remainder of 2.\nThree 8s multiplied together: 8 × 8 × 8 = 512.\n512 divided by 3 leaves a remainder of 2.\nThe same again!\n\nAnd now, 10 and 7.\n\nI pick 10.\nI pick 7.\n10 divided by 7 leaves a remainder of 3.\nSeven 10s multiplied together: 10 × 10 × 10 × 10 × 10 × 10 × 10 = 10,000,000.\n10,000,000 divided by 7 leaves a remainder of 3.\nAnd again!\n\nThree out of three. Maybe this is not a coincidence."
+    "text": "Fermat’s little theorem",
+    "crumbs": [
+      "Contents"
+    ]
+  },
+  {
+    "objectID": "results/aks-primality/index.html#chapters",
+    "href": "results/aks-primality/index.html#chapters",
+    "title": "PRIMES is in P: the AKS primality test",
+    "section": "",
+    "text": "Fermat’s little theorem",
+    "crumbs": [
+      "Contents"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Maths, Understood",
+    "section": "",
+    "text": "Some results in mathematics are too beautiful to just take on trust. Here I pick one at a time, work through it until I actually understand why it is true, and write that understanding down for anyone else who enjoys this kind of thing.\n\n\n\n\n\n\n\n\n\nPRIMES is in P: the AKS primality test\n\n\n\n\n\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "about.html",
@@ -14,10 +34,13 @@
     "text": "I like mathematics. This site is where I work through results I find interesting and write up what I learn."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Maths, Understood",
+    "objectID": "results/aks-primality/fermats-little-theorem.html",
+    "href": "results/aks-primality/fermats-little-theorem.html",
+    "title": "Chapter 1: Fermat’s little theorem",
     "section": "",
-    "text": "Some results in mathematics are too beautiful to just take on trust. Here I pick one at a time, work through it until I actually understand why it is true, and write that understanding down for anyone else who enjoys this kind of thing.\n\n\n\n\n\n\n\n\n\nPRIMES is in P: the AKS primality test\n\n\n\n\n\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Let me show you a trick.\n\nPick a whole number: 0, 1, 2, 3, 4, 5, 6, …\nPick a prime number: 2, 3, 5, 7, 11, …\nDivide your whole number by your prime number and note the remainder. Remember this.\nNow write down your whole number as many times as your prime number says, and multiply them all together.\nDivide the result by your prime number and note the remainder.\nIs this the same remainder as in step 3?\n\nHere is mine.\n\nI pick 7.\nI pick 5.\n7 divided by 5 leaves a remainder of 2.\nFive 7s multiplied together: 7 × 7 × 7 × 7 × 7 = 16,807.\n16,807 divided by 5 leaves a remainder of 2.\nYes, the same!\n\nMaybe I just got lucky. Let me try two more.\nThis time, 8 and 3.\n\nI pick 8.\nI pick 3.\n8 divided by 3 leaves a remainder of 2.\nThree 8s multiplied together: 8 × 8 × 8 = 512.\n512 divided by 3 leaves a remainder of 2.\nThe same again!\n\nAnd now, 10 and 7.\n\nI pick 10.\nI pick 7.\n10 divided by 7 leaves a remainder of 3.\nSeven 10s multiplied together: 10 × 10 × 10 × 10 × 10 × 10 × 10 = 10,000,000.\n10,000,000 divided by 7 leaves a remainder of 3.\nAnd again!\n\nThree out of three. Maybe this is not a coincidence.",
+    "crumbs": [
+      "1. Fermat's little theorem"
+    ]
   }
 ]

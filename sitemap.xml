@@ -2,14 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://pokhiii.github.io/math/results/aks-primality/index.html</loc>
-    <lastmod>2026-12-15T18:01:01.483Z</lastmod>
+    <lastmod>2026-12-15T18:03:39.975Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pokhiii.github.io/math/index.html</loc>
+    <lastmod>2026-12-15T16:54:24.895Z</lastmod>
   </url>
   <url>
     <loc>https://pokhiii.github.io/math/about.html</loc>
     <lastmod>2026-12-15T16:54:36.342Z</lastmod>
   </url>
   <url>
-    <loc>https://pokhiii.github.io/math/index.html</loc>
-    <lastmod>2026-12-15T16:54:24.895Z</lastmod>
+    <loc>https://pokhiii.github.io/math/results/aks-primality/fermats-little-theorem.html</loc>
+    <lastmod>2026-12-15T18:03:39.975Z</lastmod>
   </url>
 </urlset>
