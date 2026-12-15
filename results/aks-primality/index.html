@@ -7,7 +7,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="dcterms.date" content="2026-12-15">
-<meta name="description" content="In progress: a deterministic polynomial-time test for primality, built on one binomial identity.">
 
 <title>PRIMES is in P: the AKS primality test – Maths, Understood</title>
 <style>
@@ -81,49 +80,6 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
-  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
-  <script>document.addEventListener("DOMContentLoaded", function () {
- var mathElements = document.getElementsByClassName("math");
- var macros = [];
- for (var i = 0; i < mathElements.length; i++) {
-  var texText = mathElements[i].firstChild;
-  if (mathElements[i].tagName == "SPAN") {
-   katex.render(texText.data, mathElements[i], {
-    displayMode: mathElements[i].classList.contains('display'),
-    throwOnError: false,
-    macros: macros,
-    fleqn: false
-   });
-}}});
-  </script>
-  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 </head>
 
@@ -334,17 +290,8 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#the-statement" id="toc-the-statement" class="nav-link active" data-scroll-target="#the-statement">The statement</a></li>
-  <li><a href="#warm-up-fermats-little-theorem" id="toc-warm-up-fermats-little-theorem" class="nav-link" data-scroll-target="#warm-up-fermats-little-theorem">Warm-up: Fermat’s little theorem</a></li>
-  <li><a href="#still-to-come" id="toc-still-to-come" class="nav-link" data-scroll-target="#still-to-come">Still to come</a></li>
-  <li><a href="#source" id="toc-source" class="nav-link" data-scroll-target="#source">Source</a></li>
-  </ul>
-</nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -355,11 +302,6 @@ window.Quarto = {
 <h1 class="title">PRIMES is in P: the AKS primality test</h1>
 </div>
 
-<div>
-  <div class="description">
-    In progress: a deterministic polynomial-time test for primality, built on one binomial identity.
-  </div>
-</div>
 
 
 <div class="quarto-title-meta">
@@ -380,53 +322,8 @@ window.Quarto = {
 </header>
 
 
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Work in progress
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>I am still working through this one, and adding to this page as I go.</p>
-</div>
-</div>
-<section id="the-statement" class="level2">
-<h2 class="anchored" data-anchor-id="the-statement">The statement</h2>
-<p>Whether a whole number is prime can be decided by a deterministic algorithm whose running time is polynomial in the number of digits.</p>
-<p>It all grows out of one identity. For integers <span class="math inline">n \ge 2</span> and <span class="math inline">a</span> with <span class="math inline">\gcd(a, n) = 1</span>,</p>
-<p><span class="math display">
-n \text{ is prime} \iff (X + a)^n \equiv X^n + a \pmod{n}.
-</span></p>
-</section>
-<section id="warm-up-fermats-little-theorem" class="level2">
-<h2 class="anchored" data-anchor-id="warm-up-fermats-little-theorem">Warm-up: Fermat’s little theorem</h2>
-<p>Pick any whole number and any prime. Multiply the number by itself until you have as many copies of it as the prime says. Divide the result by the prime, and the remainder is the same as if you had divided your original number by it.</p>
-<p>For example, take the number 2 and the prime 5. Five 2s multiplied together make 32. Divide 32 by 5 and you get 6, with 2 left over. That is the 2 we started with.</p>
-<p>In symbols: if <span class="math inline">p</span> is prime, then for every integer <span class="math inline">a</span>,</p>
-<p><span class="math display">
-a^p \equiv a \pmod{p}.
-</span></p>
-<p>This gives us a way to catch numbers that are not prime. If someone claims a number is prime, run this check on it. If the remainder comes out different, the claim is false, and we know that without finding a single factor. If it comes out the same, the number <em>might</em> be prime, but we cannot be sure.</p>
-</section>
-<section id="still-to-come" class="level2">
-<h2 class="anchored" data-anchor-id="still-to-come">Still to come</h2>
-<ul>
-<li><strong>Rest of the warm-up:</strong> why Fermat’s little theorem is true, the Carmichael numbers that fool it, and why the identity above is never fooled.</li>
-<li><strong>The algorithm:</strong> checking the identity modulo <span class="math inline">X^r - 1</span> as well, for a small <span class="math inline">r</span> and each <span class="math inline">a</span> up to <span class="math inline">\lfloor \sqrt{\varphi(r)}\, \log_2 n \rfloor</span>.</li>
-<li><strong>Why it is correct:</strong> why a small enough <span class="math inline">r</span> always exists, and how two groups built from “introspective” numbers force a contradiction if <span class="math inline">n</span> is not a prime power.</li>
-<li><strong>Worked examples:</strong> the test run on actual numbers.</li>
-<li><strong>What came after:</strong> the running time, and later improvements.</li>
-</ul>
-</section>
-<section id="source" class="level2">
-<h2 class="anchored" data-anchor-id="source">Source</h2>
-<p>M. Agrawal, N. Kayal, N. Saxena, <a href="https://www.cse.iitk.ac.in/users/manindra/algebra/primality_v6.pdf">“PRIMES is in P”</a>, <em>Annals of Mathematics</em> 160 (2004), 781–793.</p>
 
 
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
