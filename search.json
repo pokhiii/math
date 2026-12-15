@@ -82,5 +82,15 @@
     "crumbs": [
       "1. Fermat's little theorem"
     ]
+  },
+  {
+    "objectID": "results/aks-primality/fermats-little-theorem.html#not-dead-yet",
+    "href": "results/aks-primality/fermats-little-theorem.html#not-dead-yet",
+    "title": "Chapter 1: Fermat’s little theorem",
+    "section": "Not dead yet",
+    "text": "Not dead yet\nWhat if the remainders do not match? Fermat’s little theorem says that for a prime they always match. So if they don’t, p is definitely not prime.\nAnd 6 only got away with it because I chose 3. Let me choose 2 instead.\n\n2^6 = 64, and 64 divided by 6 leaves 4.\n2 divided by 6 leaves 2.\n\nDifferent. 6 is caught!\n\n\n\n\n\n\nSide note. Fermat once claimed that 4,294,967,297 is prime. Almost a century later, Euler found that it is 641 × 6,700,417. Fermat’s own little theorem could have caught the mistake: choose 3, and the remainders do not match.\n\n\n\nSo one x is not enough. But what if I try lots of them? Surely a number that is not prime cannot fool every single x.\nIt can. The smallest one that does is 561. It is 3 × 11 × 17, so it is not prime. But whichever whole number you choose, the remainders match. Every time.\nHow do you catch a number like that?",
+    "crumbs": [
+      "1. Fermat's little theorem"
+    ]
   }
 ]

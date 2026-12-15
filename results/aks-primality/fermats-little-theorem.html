@@ -371,6 +371,7 @@ window.Quarto = {
   <li><a href="#a-shortcut" id="toc-a-shortcut" class="nav-link" data-scroll-target="#a-shortcut">A shortcut</a></li>
   <li><a href="#a-ridiculously-limited-shortcut" id="toc-a-ridiculously-limited-shortcut" class="nav-link" data-scroll-target="#a-ridiculously-limited-shortcut">A ridiculously limited shortcut</a></li>
   <li><a href="#turning-the-trick-around" id="toc-turning-the-trick-around" class="nav-link" data-scroll-target="#turning-the-trick-around">Turning the trick around</a></li>
+  <li><a href="#not-dead-yet" id="toc-not-dead-yet" class="nav-link" data-scroll-target="#not-dead-yet">Not dead yet</a></li>
   </ul>
 </nav>
     </div>
@@ -508,6 +509,29 @@ window.Quarto = {
 </ul>
 <p>The same. But 6 is 2 × 3. It is not prime!</p>
 <p>So the answer is no. Matching remainders do not prove that <span class="math inline">p</span> is prime.</p>
+</section>
+<section id="not-dead-yet" class="level2">
+<h2 class="anchored" data-anchor-id="not-dead-yet">Not dead yet</h2>
+<p>What if the remainders do <em>not</em> match? Fermat’s little theorem says that for a prime they always match. So if they don’t, <span class="math inline">p</span> is definitely not prime.</p>
+<p>And 6 only got away with it because I chose 3. Let me choose 2 instead.</p>
+<ul>
+<li><span class="math inline">2^6 = 64</span>, and 64 divided by 6 leaves <strong>4</strong>.</li>
+<li>2 divided by 6 leaves <strong>2</strong>.</li>
+</ul>
+<p>Different. 6 is caught!</p>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Side note.</strong> Fermat once claimed that 4,294,967,297 is prime. Almost a century later, Euler found that it is 641 × 6,700,417. Fermat’s own little theorem could have caught the mistake: choose 3, and the remainders do not match.</p>
+</div>
+</div>
+</div>
+<p>So one <span class="math inline">x</span> is not enough. But what if I try lots of them? Surely a number that is not prime cannot fool every single <span class="math inline">x</span>.</p>
+<p>It can. The smallest one that does is 561. It is 3 × 11 × 17, so it is not prime. But whichever whole number you choose, the remainders match. Every time.</p>
+<p>How do you catch a number like that?</p>
 
 
 </section>
