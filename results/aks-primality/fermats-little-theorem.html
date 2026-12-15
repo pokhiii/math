@@ -522,7 +522,13 @@ window.Quarto = {
 <li>Some numbers that are not prime look prime for the <span class="math inline">x</span> I happened to choose. Like 6, when I chose 3.</li>
 <li>Some numbers that are not prime look prime for every <span class="math inline">x</span> I could ever choose. Like 561.</li>
 </ol>
-<p>The first problem I can fix by trying another <span class="math inline">x</span>. The second I cannot.</p>
+<p>They look like two problems, but they are really one. Say I try ten different <span class="math inline">x</span>s, and the remainders match every time. What do I have?</p>
+<ul>
+<li>A prime?</li>
+<li>A number like 6, where I have not hit the right <span class="math inline">x</span> yet?</li>
+<li>A number like 561, where there is no right <span class="math inline">x</span> to hit?</li>
+</ul>
+<p>I cannot tell. However many I try, matching remainders never prove that <span class="math inline">p</span> is prime.</p>
 <p>Numbers like 561 are called <strong>Carmichael numbers</strong>. After 561 come 1105 and 1729, and there are infinitely many of them.</p>
 <div class="callout callout-style-simple callout-note no-icon">
 <div class="callout-body d-flex">
@@ -534,7 +540,7 @@ window.Quarto = {
 </div>
 </div>
 </div>
-<p>How do you catch a Carmichael number?</p>
+<p>So I need a better test: one where a match always means prime, and that not even a Carmichael number can fool.</p>
 
 
 </section>
