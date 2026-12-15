@@ -80,22 +80,6 @@ Read it aloud like this:
 
 > "Nine to the power seven, mod seven, equals nine mod seven, which equals two."
 
-## A ridiculously limited shortcut
-
-The shortcut is nice, but its power is ridiculously limited. The number of times I multiply and the number I divide by have to be the same.
-
-Seven 9s, divided by 7? Easy, the answer is 2.
-
-Five 9s, divided by 7? The shortcut says nothing. The answer is 4, and I had to work it out the long way.
-
-Eight 9s, divided by 7? Nothing again.
-
-And even when the two numbers are the same, that number has to be prime.
-
-How often will someone ask me a question that fits all of that? Almost never. As a way to find remainders, this is close to useless.
-
-But look at that last condition again. The trick cares about whether a number is prime. So what if I stop using it to find remainders, and use it to find primes?
-
 ## Turning the trick around
 
 Give me a number $p$, and I will try to tell you whether it is prime.
