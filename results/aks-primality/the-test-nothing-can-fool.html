@@ -442,6 +442,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="the-middle-disappears">The middle disappears</h2>
 <p>Look at what survives. For a prime, every number in the middle leaves 0. Only the first and the last term are left. So if I only care about remainders, seven <span class="math inline">(X + 1)</span>s multiplied together might as well be <span class="math inline">X^7 + 1</span>.</p>
 <p>In general: take a prime number <span class="math inline">p</span> and multiply <span class="math inline">p</span> copies of <span class="math inline">(X + 1)</span> together. Replace every number in front of an <span class="math inline">X</span> with its remainder when divided by <span class="math inline">p</span>. What you are left with is <span class="math inline">X^p + 1</span>.</p>
+<p>This follows from a much more famous result, the <a href="https://en.wikipedia.org/wiki/Binomial_theorem">binomial theorem</a>. I will come back to how.</p>
 <p>Mathematicians write it like this:</p>
 <p><span class="math display">
 (X + 1)^p \equiv X^p + 1 \pmod{p}
@@ -480,7 +481,7 @@ window.Quarto = {
 <section id="why-nothing-gets-away" class="level2">
 <h2 class="anchored" data-anchor-id="why-nothing-gets-away">Why nothing gets away</h2>
 <p>Two numbers caught is nice. But 561 taught me not to trust a few examples. Why should this work for <em>every</em> number that is not prime?</p>
-<p>The secret is in where the middle numbers come from. There is a recipe for them. For 6, the number in front of <span class="math inline">X^2</span> is</p>
+<p>The secret is in where the middle numbers come from. The binomial theorem gives a recipe for them. For 6, the number in front of <span class="math inline">X^2</span> is</p>
 <p><span class="math display">
 \frac{6 \times 5}{2 \times 1} = 15
 </span></p>
@@ -493,6 +494,7 @@ window.Quarto = {
 <p><strong>If the number is not prime,</strong> it has a smaller prime inside it. 6 has a 2 inside it. So look at the number in front of <span class="math inline">X^2</span>. The 2 on the bottom cancels the 2 inside the 6. The result, 15, has lost its 2, so it can no longer be divided by 6.</p>
 <p>That happens to every number that is not prime. Whichever prime is hiding inside it, look at that power of <span class="math inline">X</span>, and the division fails.</p>
 <p>So this time it works in both directions. If the middle disappears, the number is prime. If it does not, the number is not prime. No exceptions.</p>
+<p>This is the idea of the proof, not every detail. The full proof is only a few lines long. It is Lemma 2.1 in <a href="https://www.cse.iitk.ac.in/users/manindra/algebra/primality_v6.pdf">“PRIMES is in P”</a>, the paper I am working towards.</p>
 </section>
 <section id="finally" class="level2">
 <h2 class="anchored" data-anchor-id="finally">561, finally</h2>
