@@ -42,6 +42,10 @@ Maybe I just got lucky. Let me try two more.
 
 Three out of three. Maybe this is not a coincidence.
 
+## The trick in one statement
+
+Take a whole number $x$ and a prime number $p$. Divide $x$ by $p$ and note the remainder $r$. Now multiply $p$ copies of $x$ together, and divide the result by the same prime $p$. The remainder will again be $r$.
+
 ## A shortcut
 
 Suppose the trick always works. Then it is more than a trick. It is a shortcut.
