@@ -69,13 +69,3 @@ $$
 Read it aloud like this:
 
 > "Nine to the power seven, mod seven, equals nine mod seven, which equals two."
-
-Piece by piece:
-
-| Written | Read aloud | What it means |
-|:--|:--|:--|
-| $9^7$ | "nine to the power seven", or "nine to the seventh" | seven 9s multiplied together |
-| $9^7 \bmod 7$ | "nine to the power seven, mod seven" | the remainder when that is divided by 7 |
-| $9 \bmod 7$ | "nine mod seven" | the remainder when 9 is divided by 7 |
-
-"Mod" rhymes with "rod". It is short for "modulo".
