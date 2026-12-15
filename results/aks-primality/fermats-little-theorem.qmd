@@ -129,3 +129,24 @@ The same. And yes, 5 is prime.
 The same. But 6 is 2 × 3. It is not prime!
 
 So the answer is no. Matching remainders do not prove that $p$ is prime.
+
+## Not dead yet
+
+What if the remainders do *not* match? Fermat's little theorem says that for a prime they always match. So if they don't, $p$ is definitely not prime.
+
+And 6 only got away with it because I chose 3. Let me choose 2 instead.
+
+- $2^6 = 64$, and 64 divided by 6 leaves **4**.
+- 2 divided by 6 leaves **2**.
+
+Different. 6 is caught!
+
+::: {.callout-note appearance="simple" icon=false}
+**Side note.** Fermat once claimed that 4,294,967,297 is prime. Almost a century later, Euler found that it is 641 × 6,700,417. Fermat's own little theorem could have caught the mistake: choose 3, and the remainders do not match.
+:::
+
+So one $x$ is not enough. But what if I try lots of them? Surely a number that is not prime cannot fool every single $x$.
+
+It can. The smallest one that does is 561. It is 3 × 11 × 17, so it is not prime. But whichever whole number you choose, the remainders match. Every time.
+
+How do you catch a number like that?
