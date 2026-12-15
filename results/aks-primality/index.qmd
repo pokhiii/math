@@ -17,7 +17,7 @@ $$
 
 Divide that by 5. It goes in 3,361 times, and what is left over?
 
-2.
+**2**.
 
 The same 2 we started with.
 
