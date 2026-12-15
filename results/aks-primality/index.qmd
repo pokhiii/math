@@ -3,22 +3,20 @@ title: "PRIMES is in P: the AKS primality test"
 date: 2026-12-15
 ---
 
-Pick any whole number: 0, 1, 2, 3, 4, and so on. Let's say 7.
+Let me show you a trick.
 
-Now pick any prime number: a whole number bigger than 1 that can be divided evenly only by 1 and itself. Let's say 5.
+1. Pick a whole number: 0, 1, 2, 3, 4, 5, 6, ...
+2. Pick a prime number: 2, 3, 5, 7, 11, ...
+3. Divide your whole number by your prime number and note the remainder. Remember this.
+4. Now write down your whole number as many times as your prime number says, and multiply them all together.
+5. Divide the result by your prime number and note the remainder.
+6. Is this the same remainder as in step 3?
 
-Divide 7 by 5. It goes in once, and 2 is left over. Remember that 2.
+**Here is mine.**
 
-Now take five 7s, because our prime is 5, and multiply them together:
-
-$$
-7 \times 7 \times 7 \times 7 \times 7 = 16{,}807
-$$
-
-Divide that by 5. It goes in 3,361 times, and what is left over?
-
-**2**.
-
-The same 2 we started with.
-
-Coincidence?
+1. I pick 7.
+2. I pick 5.
+3. 7 divided by 5 leaves a remainder of **2**.
+4. Five 7s multiplied together: 7 × 7 × 7 × 7 × 7 = 16,807.
+5. 16,807 divided by 5 leaves a remainder of **2**.
+6. Yes, the same!
