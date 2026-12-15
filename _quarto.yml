@@ -21,6 +21,8 @@ website:
           text: Contents
         - href: results/aks-primality/fermats-little-theorem.qmd
           text: "1. Fermat's little theorem"
+        - href: results/aks-primality/the-test-nothing-can-fool.qmd
+          text: "2. The test nothing can fool"
   page-navigation: true
 
 format:

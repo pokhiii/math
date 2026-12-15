@@ -6,3 +6,4 @@ date: 2026-12-15
 ## Chapters
 
 1. [Fermat's little theorem](fermats-little-theorem.qmd)
+2. [The test nothing can fool](the-test-nothing-can-fool.qmd)

@@ -1,0 +1,39 @@
+---
+title: "Chapter 2: The test nothing can fool"
+---
+
+The last chapter ended with a question: how do you catch a Carmichael number? Keep it in mind. First, let me show you another trick.
+
+1. Pick a prime number: 2, 3, 5, 7, 11, ...
+2. Write down $(X + 1)$ as many times as your prime number says, and multiply them all together. Leave $X$ as a letter. Do not put a number in its place.
+3. Look at the numbers in front of the $X$s. Ignore the very first and the very last term.
+4. Divide each of those numbers by your prime number and note the remainders.
+5. Are the remainders all 0?
+
+**Here is mine.**
+
+1. I pick 3.
+2. Three of them multiplied together: $(X + 1)(X + 1)(X + 1) = X^3 + 3X^2 + 3X + 1$.
+3. Ignoring the first and last terms, I have 3 and 3.
+4. Divided by 3, they leave **0** and **0**.
+5. Yes, all 0!
+
+Lucky again? Let me try two more.
+
+**This time, 5.**
+
+1. I pick 5.
+2. Five of them multiplied together: $X^5 + 5X^4 + 10X^3 + 10X^2 + 5X + 1$.
+3. I have 5, 10, 10 and 5.
+4. Divided by 5, they leave **0**, **0**, **0** and **0**.
+5. All 0 again!
+
+**And now, 7.**
+
+1. I pick 7.
+2. Seven of them multiplied together: $X^7 + 7X^6 + 21X^5 + 35X^4 + 35X^3 + 21X^2 + 7X + 1$.
+3. I have 7, 21, 35, 35, 21 and 7.
+4. Divided by 7, every one of them leaves **0**.
+5. And again!
+
+Three out of three. By now you know this is not a coincidence.
