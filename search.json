@@ -38,7 +38,17 @@
     "href": "results/aks-primality/fermats-little-theorem.html",
     "title": "Chapter 1: Fermat’s little theorem",
     "section": "",
-    "text": "Let me show you a trick.\n\nPick a whole number: 0, 1, 2, 3, 4, 5, 6, …\nPick a prime number: 2, 3, 5, 7, 11, …\nDivide your whole number by your prime number and note the remainder. Remember this.\nNow write down your whole number as many times as your prime number says, and multiply them all together.\nDivide the result by your prime number and note the remainder.\nIs this the same remainder as in step 3?\n\nHere is mine.\n\nI pick 7.\nI pick 5.\n7 divided by 5 leaves a remainder of 2.\nFive 7s multiplied together: 7 × 7 × 7 × 7 × 7 = 16,807.\n16,807 divided by 5 leaves a remainder of 2.\nYes, the same!\n\nMaybe I just got lucky. Let me try two more.\nThis time, 8 and 3.\n\nI pick 8.\nI pick 3.\n8 divided by 3 leaves a remainder of 2.\nThree 8s multiplied together: 8 × 8 × 8 = 512.\n512 divided by 3 leaves a remainder of 2.\nThe same again!\n\nAnd now, 10 and 7.\n\nI pick 10.\nI pick 7.\n10 divided by 7 leaves a remainder of 3.\nSeven 10s multiplied together: 10 × 10 × 10 × 10 × 10 × 10 × 10 = 10,000,000.\n10,000,000 divided by 7 leaves a remainder of 3.\nAnd again!\n\nThree out of three. Maybe this is not a coincidence.",
+    "text": "Let me show you a trick.\nHere is mine.\nMaybe I just got lucky. Let me try two more.\nThis time, 8 and 3.\nAnd now, 10 and 7.\nThree out of three. Maybe this is not a coincidence.",
+    "crumbs": [
+      "1. Fermat's little theorem"
+    ]
+  },
+  {
+    "objectID": "results/aks-primality/fermats-little-theorem.html#a-shortcut",
+    "href": "results/aks-primality/fermats-little-theorem.html#a-shortcut",
+    "title": "Chapter 1: Fermat’s little theorem",
+    "section": "A shortcut",
+    "text": "A shortcut\nSuppose the trick always works. Then it is more than a trick. It is a shortcut.\nSay someone asks me: what is the remainder when 9 × 9 × 9 × 9 × 9 × 9 × 9 is divided by 7?\nThe long way. Multiply it all out to get 4,782,969. Divide that by 7. It goes in 683,281 times, with a remainder of 2.\nThe short way. There are seven 9s, and I am dividing by 7, which is prime. That is exactly the trick! So the answer must be the same as the remainder when plain 9 is divided by 7, which is 2. Done.\nNow a monster. Write down 100 ninety-seven times, and multiply them all together. The result has 195 digits. What is the remainder when it is divided by 97?\n97 is prime, and there are ninety-seven 100s. So I only need to divide 100 by 97. The remainder is 3.\nA 195-digit number, and we did it in our heads.\nOne warning: the shortcut needs the number of copies to be the same as the prime we are dividing by. With five 9s instead of seven, dividing by 7 leaves 4, not 2.\nMathematicians have a short way of writing all this. Seven 9s multiplied together is written 9^7, and “the remainder when divided by 7” is written “mod 7”. So what we just found is\n\n9^7 \\bmod 7 = 9 \\bmod 7 = 2.",
     "crumbs": [
       "1. Fermat's little theorem"
     ]

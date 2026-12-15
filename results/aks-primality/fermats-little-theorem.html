@@ -80,6 +80,49 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -319,8 +362,14 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#a-shortcut" id="toc-a-shortcut" class="nav-link active" data-scroll-target="#a-shortcut">A shortcut</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -383,8 +432,23 @@ ul.task-list li input[type="checkbox"] {
 <li>And again!</li>
 </ol>
 <p>Three out of three. Maybe this is not a coincidence.</p>
+<section id="a-shortcut" class="level2">
+<h2 class="anchored" data-anchor-id="a-shortcut">A shortcut</h2>
+<p>Suppose the trick always works. Then it is more than a trick. It is a shortcut.</p>
+<p>Say someone asks me: what is the remainder when 9 × 9 × 9 × 9 × 9 × 9 × 9 is divided by 7?</p>
+<p><strong>The long way.</strong> Multiply it all out to get 4,782,969. Divide that by 7. It goes in 683,281 times, with a remainder of <strong>2</strong>.</p>
+<p><strong>The short way.</strong> There are seven 9s, and I am dividing by 7, which is prime. That is exactly the trick! So the answer must be the same as the remainder when plain 9 is divided by 7, which is <strong>2</strong>. Done.</p>
+<p>Now a monster. Write down 100 ninety-seven times, and multiply them all together. The result has 195 digits. What is the remainder when it is divided by 97?</p>
+<p>97 is prime, and there are ninety-seven 100s. So I only need to divide 100 by 97. The remainder is <strong>3</strong>.</p>
+<p>A 195-digit number, and we did it in our heads.</p>
+<p>One warning: the shortcut needs the number of copies to be the same as the prime we are dividing by. With five 9s instead of seven, dividing by 7 leaves 4, not 2.</p>
+<p>Mathematicians have a short way of writing all this. Seven 9s multiplied together is written <span class="math inline">9^7</span>, and “the remainder when divided by 7” is written “mod 7”. So what we just found is</p>
+<p><span class="math display">
+9^7 \bmod 7 = 9 \bmod 7 = 2.
+</span></p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
