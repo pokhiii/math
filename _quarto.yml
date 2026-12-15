@@ -13,6 +13,15 @@ website:
         text: Home
       - href: about.qmd
         text: About
+  sidebar:
+    - id: aks
+      title: "PRIMES is in P"
+      contents:
+        - href: results/aks-primality/index.qmd
+          text: Contents
+        - href: results/aks-primality/fermats-little-theorem.qmd
+          text: "1. Fermat's little theorem"
+  page-navigation: true
 
 format:
   html:

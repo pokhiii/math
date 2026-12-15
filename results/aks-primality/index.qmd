@@ -3,42 +3,6 @@ title: "PRIMES is in P: the AKS primality test"
 date: 2026-12-15
 ---
 
-Let me show you a trick.
+## Chapters
 
-1. Pick a whole number: 0, 1, 2, 3, 4, 5, 6, ...
-2. Pick a prime number: 2, 3, 5, 7, 11, ...
-3. Divide your whole number by your prime number and note the remainder. Remember this.
-4. Now write down your whole number as many times as your prime number says, and multiply them all together.
-5. Divide the result by your prime number and note the remainder.
-6. Is this the same remainder as in step 3?
-
-**Here is mine.**
-
-1. I pick 7.
-2. I pick 5.
-3. 7 divided by 5 leaves a remainder of **2**.
-4. Five 7s multiplied together: 7 × 7 × 7 × 7 × 7 = 16,807.
-5. 16,807 divided by 5 leaves a remainder of **2**.
-6. Yes, the same!
-
-Maybe I just got lucky. Let me try two more.
-
-**This time, 8 and 3.**
-
-1. I pick 8.
-2. I pick 3.
-3. 8 divided by 3 leaves a remainder of **2**.
-4. Three 8s multiplied together: 8 × 8 × 8 = 512.
-5. 512 divided by 3 leaves a remainder of **2**.
-6. The same again!
-
-**And now, 10 and 7.**
-
-1. I pick 10.
-2. I pick 7.
-3. 10 divided by 7 leaves a remainder of **3**.
-4. Seven 10s multiplied together: 10 × 10 × 10 × 10 × 10 × 10 × 10 = 10,000,000.
-5. 10,000,000 divided by 7 leaves a remainder of **3**.
-6. And again!
-
-Three out of three. Maybe this is not a coincidence.
+1. [Fermat's little theorem](fermats-little-theorem.qmd)
