@@ -44,6 +44,8 @@ Look at what survives. For a prime, every number in the middle leaves 0. Only th
 
 In general: take a prime number $p$ and multiply $p$ copies of $(X + 1)$ together. Replace every number in front of an $X$ with its remainder when divided by $p$. What you are left with is $X^p + 1$.
 
+This follows from a much more famous result, the [binomial theorem](https://en.wikipedia.org/wiki/Binomial_theorem). I will come back to how.
+
 Mathematicians write it like this:
 
 $$
@@ -86,7 +88,7 @@ And notice what I did not do. I did not choose an $x$. Last time, 6 got away bec
 
 Two numbers caught is nice. But 561 taught me not to trust a few examples. Why should this work for *every* number that is not prime?
 
-The secret is in where the middle numbers come from. There is a recipe for them. For 6, the number in front of $X^2$ is
+The secret is in where the middle numbers come from. The binomial theorem gives a recipe for them. For 6, the number in front of $X^2$ is
 
 $$
 \frac{6 \times 5}{2 \times 1} = 15
@@ -107,6 +109,8 @@ Start at 6 and count down on the top. Count down to 1 on the bottom. Use as many
 That happens to every number that is not prime. Whichever prime is hiding inside it, look at that power of $X$, and the division fails.
 
 So this time it works in both directions. If the middle disappears, the number is prime. If it does not, the number is not prime. No exceptions.
+
+This is the idea of the proof, not every detail. The full proof is only a few lines long. It is Lemma 2.1 in ["PRIMES is in P"](https://www.cse.iitk.ac.in/users/manindra/algebra/primality_v6.pdf), the paper I am working towards.
 
 ## 561, finally
 
