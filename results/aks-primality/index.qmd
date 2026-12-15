@@ -1,12 +1,12 @@
 ---
 title: "PRIMES is in P: the AKS primality test"
 date: 2026-12-15
-description: "Coming soon: a deterministic polynomial-time test for primality, built on one binomial identity."
+description: "In progress: a deterministic polynomial-time test for primality, built on one binomial identity."
 ---
 
 ::: {.callout-note}
-## Coming soon
-I am still working through this one. Below is the result itself and what the write-up will cover.
+## Work in progress
+I am still working through this one, and adding to this page as I go.
 :::
 
 ## The statement
@@ -19,9 +19,23 @@ $$
 n \text{ is prime} \iff (X + a)^n \equiv X^n + a \pmod{n}.
 $$
 
-## What this page will cover
+## Warm-up: Fermat's little theorem
 
-- **Warm-up:** Fermat's little theorem, the Carmichael numbers that fool it, and why the identity above is never fooled.
+Pick any whole number and any prime. Multiply the number by itself until you have as many copies of it as the prime says. Divide the result by the prime, and the remainder is the same as if you had divided your original number by it.
+
+For example, take the number 2 and the prime 5. Five 2s multiplied together make 32. Divide 32 by 5 and you get 6, with 2 left over. That is the 2 we started with.
+
+In symbols: if $p$ is prime, then for every integer $a$,
+
+$$
+a^p \equiv a \pmod{p}.
+$$
+
+This gives us a way to catch numbers that are not prime. If someone claims a number is prime, run this check on it. If the remainder comes out different, the claim is false, and we know that without finding a single factor. If it comes out the same, the number *might* be prime, but we cannot be sure.
+
+## Still to come
+
+- **Rest of the warm-up:** why Fermat's little theorem is true, the Carmichael numbers that fool it, and why the identity above is never fooled.
 - **The algorithm:** checking the identity modulo $X^r - 1$ as well, for a small $r$ and each $a$ up to $\lfloor \sqrt{\varphi(r)}\, \log_2 n \rfloor$.
 - **Why it is correct:** why a small enough $r$ always exists, and how two groups built from "introspective" numbers force a contradiction if $n$ is not a prime power.
 - **Worked examples:** the test run on actual numbers.
