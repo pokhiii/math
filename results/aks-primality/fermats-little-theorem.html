@@ -510,7 +510,13 @@ window.Quarto = {
 <p>Different. 6 is caught!</p>
 <p>So one <span class="math inline">x</span> is not enough. But what if I try lots of them? Surely a number that is not prime cannot fool every single <span class="math inline">x</span>.</p>
 <p>It can. The smallest one that does is 561. It is 3 × 11 × 17, so it is not prime. But whichever whole number you choose, the remainders match. Every time.</p>
-<p>How do you catch a number like that?</p>
+<p>So using Fermat’s little theorem in reverse has two problems:</p>
+<ol type="1">
+<li>Some numbers that are not prime look prime for the <span class="math inline">x</span> I happened to choose. Like 6, when I chose 3.</li>
+<li>Some numbers that are not prime look prime for every <span class="math inline">x</span> I could ever choose. Like 561.</li>
+</ol>
+<p>The first problem I can fix by trying another <span class="math inline">x</span>. The second I cannot.</p>
+<p>How do you catch a number like 561?</p>
 
 
 </section>
