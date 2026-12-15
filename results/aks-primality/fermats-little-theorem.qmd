@@ -46,7 +46,9 @@ Three out of three. Maybe this is not a coincidence.
 
 Take a whole number $x$ and a prime number $p$. Divide $x$ by $p$ and note the remainder $r$. Now multiply $p$ copies of $x$ together, and divide the result by the same prime $p$. The remainder will again be $r$.
 
-This is called **Fermat's little theorem**. It works for every whole number and every prime. I have not shown you why yet, but I will.
+This is called **Fermat's little theorem**. It works for every whole number and every prime.
+
+I am not going to prove it here. Pierre de Fermat, a French lawyer who did mathematics on the side, stated it in a letter in 1640. He did not include a proof, saying he would have sent it if he did not fear it being too long. Leonhard Euler, a mathematician from Switzerland, gave the first published proof, in 1736.
 
 ## A shortcut
 
