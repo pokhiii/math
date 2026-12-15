@@ -4,7 +4,7 @@
     "href": "results/aks-primality/index.html",
     "title": "PRIMES is in P: the AKS primality test",
     "section": "",
-    "text": "Pick any whole number: 0, 1, 2, 3, 4, and so on. Let’s say 7.\nNow pick any prime number: a whole number bigger than 1 that can be divided evenly only by 1 and itself. Let’s say 5.\nDivide 7 by 5. It goes in once, and 2 is left over. Remember that 2.\nNow take five 7s, because our prime is 5, and multiply them together:\n\n7 \\times 7 \\times 7 \\times 7 \\times 7 = 16{,}807\n\nDivide that by 5. It goes in 3,361 times, and what is left over?\n2.\nThe same 2 we started with.\nCoincidence?"
+    "text": "Let me show you a trick.\n\nPick a whole number: 0, 1, 2, 3, 4, 5, 6, …\nPick a prime number: 2, 3, 5, 7, 11, …\nDivide your whole number by your prime number and note the remainder. Remember this.\nNow write down your whole number as many times as your prime number says, and multiply them all together.\nDivide the result by your prime number and note the remainder.\nIs this the same remainder as in step 3?\n\nHere is mine.\n\nI pick 7.\nI pick 5.\n7 divided by 5 leaves a remainder of 2.\nFive 7s multiplied together: 7 × 7 × 7 × 7 × 7 = 16,807.\n16,807 divided by 5 leaves a remainder of 2.\nYes, the same!"
   },
   {
     "objectID": "about.html",

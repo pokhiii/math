@@ -80,49 +80,6 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
-  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
-  <script>document.addEventListener("DOMContentLoaded", function () {
- var mathElements = document.getElementsByClassName("math");
- var macros = [];
- for (var i = 0; i < mathElements.length; i++) {
-  var texText = mathElements[i].firstChild;
-  if (mathElements[i].tagName == "SPAN") {
-   katex.render(texText.data, mathElements[i], {
-    displayMode: mathElements[i].classList.contains('display'),
-    throwOnError: false,
-    macros: macros,
-    fleqn: false
-   });
-}}});
-  </script>
-  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 </head>
 
@@ -365,17 +322,24 @@ window.Quarto = {
 </header>
 
 
-<p>Pick any whole number: 0, 1, 2, 3, 4, and so on. Let’s say 7.</p>
-<p>Now pick any prime number: a whole number bigger than 1 that can be divided evenly only by 1 and itself. Let’s say 5.</p>
-<p>Divide 7 by 5. It goes in once, and 2 is left over. Remember that 2.</p>
-<p>Now take five 7s, because our prime is 5, and multiply them together:</p>
-<p><span class="math display">
-7 \times 7 \times 7 \times 7 \times 7 = 16{,}807
-</span></p>
-<p>Divide that by 5. It goes in 3,361 times, and what is left over?</p>
-<p><strong>2</strong>.</p>
-<p>The same 2 we started with.</p>
-<p>Coincidence?</p>
+<p>Let me show you a trick.</p>
+<ol type="1">
+<li>Pick a whole number: 0, 1, 2, 3, 4, 5, 6, …</li>
+<li>Pick a prime number: 2, 3, 5, 7, 11, …</li>
+<li>Divide your whole number by your prime number and note the remainder. Remember this.</li>
+<li>Now write down your whole number as many times as your prime number says, and multiply them all together.</li>
+<li>Divide the result by your prime number and note the remainder.</li>
+<li>Is this the same remainder as in step 3?</li>
+</ol>
+<p><strong>Here is mine.</strong></p>
+<ol type="1">
+<li>I pick 7.</li>
+<li>I pick 5.</li>
+<li>7 divided by 5 leaves a remainder of <strong>2</strong>.</li>
+<li>Five 7s multiplied together: 7 × 7 × 7 × 7 × 7 = 16,807.</li>
+<li>16,807 divided by 5 leaves a remainder of <strong>2</strong>.</li>
+<li>Yes, the same!</li>
+</ol>
 
 
 
