@@ -88,7 +88,17 @@ And notice what I did not do. I did not choose an $x$. Last time, 6 got away bec
 
 Two numbers caught is nice. But 561 taught me not to trust a few examples. Why should this work for *every* number that is not prime?
 
-The secret is in where the middle numbers come from. The binomial theorem gives a recipe for them. For 6, the number in front of $X^2$ is
+Stack up the numbers from every power so far, and you get a famous picture: [Pascal's triangle](https://en.wikipedia.org/wiki/Pascal%27s_triangle). The edges are all 1s, and every other number is the sum of the two above it.
+
+::: {#fig-pascal}
+{{< include _pascal-triangle.md >}}
+
+The number on the left is the power. A blue circle means the number can be divided by that power. An orange square means it cannot.
+:::
+
+In the rows for 2, 3, 5 and 7, the whole middle is blue. In the rows for 4 and 6, something always sticks out.
+
+Why? The secret is in where these numbers come from. The binomial theorem gives a recipe for them. For 6, the number in front of $X^2$ is
 
 $$
 \frac{6 \times 5}{2 \times 1} = 15
