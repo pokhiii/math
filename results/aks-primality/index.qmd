@@ -1,0 +1,32 @@
+---
+title: "PRIMES is in P: the AKS primality test"
+date: 2026-12-15
+description: "Coming soon: a deterministic polynomial-time test for primality, built on one binomial identity."
+---
+
+::: {.callout-note}
+## Coming soon
+I am still working through this one. Below is the result itself and what the write-up will cover.
+:::
+
+## The statement
+
+Whether a whole number is prime can be decided by a deterministic algorithm whose running time is polynomial in the number of digits.
+
+It all grows out of one identity. For integers $n \ge 2$ and $a$ with $\gcd(a, n) = 1$,
+
+$$
+n \text{ is prime} \iff (X + a)^n \equiv X^n + a \pmod{n}.
+$$
+
+## What this page will cover
+
+- **Warm-up:** Fermat's little theorem, the Carmichael numbers that fool it, and why the identity above is never fooled.
+- **The algorithm:** checking the identity modulo $X^r - 1$ as well, for a small $r$ and each $a$ up to $\lfloor \sqrt{\varphi(r)}\, \log_2 n \rfloor$.
+- **Why it is correct:** why a small enough $r$ always exists, and how two groups built from "introspective" numbers force a contradiction if $n$ is not a prime power.
+- **Worked examples:** the test run on actual numbers.
+- **What came after:** the running time, and later improvements.
+
+## Source
+
+M. Agrawal, N. Kayal, N. Saxena, ["PRIMES is in P"](https://www.cse.iitk.ac.in/users/manindra/algebra/primality_v6.pdf), *Annals of Mathematics* 160 (2004), 781–793.
