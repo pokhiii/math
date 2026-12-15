@@ -1,0 +1,10 @@
+---
+title: "Maths, Understood"
+listing:
+  contents: "results/*/index.qmd"
+  sort: "date desc"
+  type: default
+  fields: [title, date, description]
+---
+
+Some results in mathematics are too beautiful to just take on trust. Here I pick one at a time, work through it until I actually understand *why* it is true, and write that understanding down for anyone else who enjoys this kind of thing.

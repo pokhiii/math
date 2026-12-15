@@ -1,0 +1,26 @@
+project:
+  type: website
+  render:
+    - "*.qmd"
+    - "results/**/*.qmd"
+
+website:
+  title: "Maths, Understood"
+  site-url: https://pokhiii.github.io/math/
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    html-math-method: katex
+    toc: true
+
+execute:
+  freeze: auto
