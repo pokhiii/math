@@ -565,18 +565,39 @@ Figure&nbsp;1: The number on the left is the power. A blue circle means the numb
 </figure>
 </div>
 <p>In the rows for 2, 3, 5 and 7, the whole middle is blue. In the rows for 4 and 6, something always sticks out.</p>
-<p>Why? The secret is in where these numbers come from. The binomial theorem gives a recipe for them. For 6, the number in front of <span class="math inline">X^2</span> is</p>
+<p>Why? Let me count.</p>
+<p>Start small, with three brackets: <span class="math inline">(X + 1)(X + 1)(X + 1)</span>. To multiply them out, take one thing from each bracket, either the <span class="math inline">X</span> or the 1, in every possible way. How many ways give me <span class="math inline">X^2</span>? I need <span class="math inline">X</span> from two brackets and 1 from the other:</p>
+<ul>
+<li><span class="math inline">X \cdot X \cdot 1</span></li>
+<li><span class="math inline">X \cdot 1 \cdot X</span></li>
+<li><span class="math inline">1 \cdot X \cdot X</span></li>
+</ul>
+<p>Three ways. That is why there is a 3 in front of <span class="math inline">X^2</span>. The number in front is just a count.</p>
+<p>Now six brackets. How many ways give me <span class="math inline">X^2</span>? I need to pick two brackets out of six to take an <span class="math inline">X</span> from.</p>
+<ul>
+<li>For the first pick, I have 6 brackets to choose from.</li>
+<li>For the second pick, 5 are left.</li>
+</ul>
+<p>That makes 6 × 5 = 30. But I have counted every pair twice: picking bracket 1 and then bracket 4 is the same as picking 4 and then 1. So I divide by 2.</p>
 <p><span class="math display">
-\frac{6 \times 5}{2 \times 1} = 15
+\frac{6 \times 5}{2} = 15
 </span></p>
-<p>and the number in front of <span class="math inline">X^3</span> is</p>
+<p>There is the 15 from the triangle. For <span class="math inline">X^3</span> I pick three brackets: 6 × 5 × 4 = 120. The same three can be picked in 3 × 2 × 1 = 6 different orders, so I divide by 6.</p>
 <p><span class="math display">
-\frac{6 \times 5 \times 4}{3 \times 2 \times 1} = 20.
+\frac{6 \times 5 \times 4}{3 \times 2 \times 1} = 20
 </span></p>
-<p>Start at 6 and count down on the top. Count down to 1 on the bottom. Use as many numbers as the power of <span class="math inline">X</span>.</p>
-<p><strong>If the number is prime,</strong> say 7, the top always starts with 7. The bottom only has numbers smaller than 7, and nothing smaller than a prime can cancel it. The 7 survives, so the result can always be divided by 7.</p>
-<p><strong>If the number is not prime,</strong> it has a smaller prime inside it. 6 has a 2 inside it. So look at the number in front of <span class="math inline">X^2</span>. The 2 on the bottom cancels the 2 inside the 6. The result, 15, has lost its 2, so it can no longer be divided by 6.</p>
-<p>That happens to every number that is not prime. Whichever prime is hiding inside it, look at that power of <span class="math inline">X</span>, and the division fails.</p>
+<p>There is the 20. The top counts the picks. The bottom removes the repeats.</p>
+<p><strong>Now take a prime, like 7.</strong> Here is the number in front of <span class="math inline">X^3</span>:</p>
+<p><span class="math display">
+\frac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35
+</span></p>
+<p>The top starts with 7. To get rid of that 7, something on the bottom would have to cancel it. But 7 is prime, and everything on the bottom is smaller than 7. Nothing can touch it. So the 7 survives, and 35 can be divided by 7. The same goes for every number in the middle.</p>
+<p><strong>Now take 6, which is not prime.</strong> It is 2 × 3, so there is a 2 hiding inside it. Look at the number in front of <span class="math inline">X^2</span>:</p>
+<p><span class="math display">
+\frac{6 \times 5}{2} = \frac{\cancel{2} \times 3 \times 5}{\cancel{2}} = 3 \times 5 = 15
+</span></p>
+<p>The 2 on the bottom cancels the 2 inside the 6. What is left has no 2 in it, so it cannot be divided by 6.</p>
+<p>Every number that is not prime has a smaller prime hiding inside it. If it is a 2, look at <span class="math inline">X^2</span>. If it is a 3, look at <span class="math inline">X^3</span>. The bottom always cancels one of them, and the division fails.</p>
 <p>So this time it works in both directions. If the middle disappears, the number is prime. If it does not, the number is not prime. No exceptions.</p>
 </section>
 <section id="finally" class="level2">
