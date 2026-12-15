@@ -58,8 +58,6 @@ Now a monster. Write down 100 ninety-seven times, and multiply them all together
 
 A 195-digit number, and we did it in our heads.
 
-One warning: the shortcut needs the number of copies to be the same as the prime we are dividing by. With five 9s instead of seven, dividing by 7 leaves 4, not 2.
-
 Mathematicians have a short way of writing all this. Seven 9s multiplied together is written $9^7$, and "the remainder when divided by 7" is written "mod 7". So what we just found is
 
 $$
@@ -69,3 +67,19 @@ $$
 Read it aloud like this:
 
 > "Nine to the power seven, mod seven, equals nine mod seven, which equals two."
+
+## A ridiculously limited shortcut
+
+The shortcut is nice, but its power is ridiculously limited. The number of times I multiply and the number I divide by have to be the same.
+
+Seven 9s, divided by 7? Easy, the answer is 2.
+
+Five 9s, divided by 7? The shortcut says nothing. The answer is 4, and I had to work it out the long way.
+
+Eight 9s, divided by 7? Nothing again.
+
+And even when the two numbers are the same, that number has to be prime.
+
+How often will someone ask me a question that fits all of that? Almost never. As a way to find remainders, this is close to useless.
+
+But look at that last condition again. The trick cares about whether a number is prime. So what if I stop using it to find remainders, and use it to find primes?
